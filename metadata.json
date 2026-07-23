@@ -1,0 +1,6 @@
+{
+  "name": "PlaceMux Observability & SLO Platform",
+  "description": "Enterprise observability, semantic metric layer, SLOs & error budgets, automated data quality, interactive data lineage, and alert management for PlaceMux Phase 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
